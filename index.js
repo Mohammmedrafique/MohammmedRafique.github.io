@@ -135,9 +135,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const roles = [
       "Gen AI Full Stack Developer",
       "SDE-1 at Schoollog",
+      "Next.js • NestJS • MERN • React Native",
       "2.5+ Years Production Experience",
-      "MERN Stack & Generative AI",
-      "Building AI-Powered Web Apps",
+      "LLM Integration & Prompt Engineering",
     ];
 
     let roleIndex = 0;

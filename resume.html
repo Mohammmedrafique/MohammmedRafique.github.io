@@ -7,7 +7,7 @@
   <style>
     @page {
       size: letter;
-      margin: 0.34in 0.42in;
+      margin: 0.38in 0.44in;
     }
 
     * {
@@ -18,8 +18,8 @@
 
     body {
       font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-      font-size: 9pt;
-      line-height: 1.34;
+      font-size: 9.3pt;
+      line-height: 1.38;
       color: #111827;
       background-color: #ffffff;
       -webkit-font-smoothing: antialiased;
@@ -34,13 +34,13 @@
     /* HEADER */
     .header {
       text-align: center;
-      margin-bottom: 8pt;
-      padding-bottom: 6pt;
+      margin-bottom: 8.5pt;
+      padding-bottom: 6.5pt;
       border-bottom: 1.5pt solid #0f172a;
     }
 
     .name {
-      font-size: 19pt;
+      font-size: 19.5pt;
       font-weight: 700;
       letter-spacing: 0.6px;
       color: #0f172a;
@@ -50,17 +50,17 @@
     }
 
     .title {
-      font-size: 9.8pt;
+      font-size: 10pt;
       font-weight: 600;
-      color: #2563eb;
+      color: #1d4ed8;
       margin-bottom: 3.5pt;
       letter-spacing: 0.15px;
     }
 
     .contact-info {
-      font-size: 8.3pt;
+      font-size: 8.4pt;
       color: #334155;
-      line-height: 1.36;
+      line-height: 1.38;
     }
 
     .contact-info a {
@@ -76,25 +76,25 @@
 
     /* SECTION */
     .section {
-      margin-bottom: 7.5pt;
+      margin-bottom: 8.5pt;
     }
 
     .section-title {
-      font-size: 9.8pt;
+      font-size: 10pt;
       font-weight: 700;
       color: #0f172a;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       border-bottom: 1pt solid #cbd5e1;
-      padding-bottom: 1.5pt;
-      margin-bottom: 4.5pt;
+      padding-bottom: 2pt;
+      margin-bottom: 5pt;
     }
 
     .summary-text {
-      font-size: 8.8pt;
+      font-size: 9.1pt;
       color: #334155;
       text-align: left;
-      line-height: 1.34;
+      line-height: 1.38;
     }
 
     /* SKILLS - single-flow inline for clean ATS parsing */
@@ -103,9 +103,9 @@
     }
 
     .skill-row {
-      font-size: 8.8pt;
-      line-height: 1.34;
-      margin-bottom: 2pt;
+      font-size: 9.1pt;
+      line-height: 1.38;
+      margin-bottom: 2.5pt;
     }
 
     .skill-category {
@@ -117,9 +117,9 @@
       color: #334155;
     }
 
-    /* ENTRIES - linear flow for exact ATS reading order */
+    /* ENTRIES - grid layout keeps exact DOM/PDF reading order */
     .entry {
-      margin-bottom: 6pt;
+      margin-bottom: 7.5pt;
     }
 
     .entry:last-child {
@@ -127,41 +127,44 @@
     }
 
     .entry-top {
-      width: 100%;
-      overflow: hidden;
-      margin-bottom: 1pt;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: baseline;
+      column-gap: 8pt;
+      margin-bottom: 1.5pt;
     }
 
     .entry-title {
-      font-size: 9.3pt;
+      font-size: 9.5pt;
       font-weight: 700;
       color: #0f172a;
     }
 
     .entry-subtitle {
-      font-size: 8.9pt;
+      font-size: 9.1pt;
       font-weight: 600;
-      color: #2563eb;
+      color: #1d4ed8;
     }
 
     .entry-right {
-      float: right;
-      font-size: 8.4pt;
+      font-size: 8.6pt;
       font-weight: 500;
       color: #475569;
+      white-space: nowrap;
+      text-align: right;
     }
 
     .bullets {
       list-style-type: disc;
       padding-left: 14pt;
-      margin-top: 1.5pt;
+      margin-top: 2pt;
     }
 
     .bullets li {
-      font-size: 8.7pt;
+      font-size: 9pt;
       color: #334155;
-      margin-bottom: 2pt;
-      line-height: 1.32;
+      margin-bottom: 2.5pt;
+      line-height: 1.38;
       text-align: left;
     }
 
@@ -174,15 +177,15 @@
     }
 
     .project-link {
-      font-size: 8.2pt;
+      font-size: 8.4pt;
       font-weight: 700;
-      color: #2563eb;
+      color: #1d4ed8;
       text-decoration: none;
       margin-left: 4pt;
     }
 
     .tech-stack-tag {
-      font-size: 8.3pt;
+      font-size: 8.5pt;
       font-weight: 600;
       color: #475569;
       font-style: italic;
@@ -258,7 +261,7 @@
       <!-- Schoollog -->
       <article class="entry">
         <div class="entry-top">
-          <span class="entry-title">Schoollog</span> — <span class="entry-subtitle">Software Development Engineer I (SDE-1), Full-time</span>
+          <span><span class="entry-title">Schoollog</span> — <span class="entry-subtitle">Software Development Engineer I (SDE-1), Full-time</span></span>
           <span class="entry-right">Aug 2024 – Present | Jaipur, India (On-site)</span>
         </div>
         <ul class="bullets">
@@ -273,19 +276,19 @@
       <!-- Masai Instructor Associate -->
       <article class="entry">
         <div class="entry-top">
-          <span class="entry-title">Masai</span> — <span class="entry-subtitle">Instructor Associate, Full-time</span>
+          <span><span class="entry-title">Masai</span> — <span class="entry-subtitle">Instructor Associate, Full-time</span></span>
           <span class="entry-right">Jan 2024 – Jul 2024 | Remote</span>
         </div>
         <ul class="bullets">
-          <li>Mentored full-stack engineering learners on the <strong>MERN Stack (MongoDB, Express.js, React.js, Node.js)</strong>, JavaScript, and Data Structures &amp; Algorithms.</li>
-          <li>Conducted debugging sessions, code reviews, and technical assessments to guide learners through production-style project builds.</li>
+          <li>Conducted technical screening and mock interviews for <strong>50+ students</strong>, evaluating <strong>JavaScript, DSA, and MERN Stack</strong> readiness.</li>
+          <li>Mentored learners through structured <strong>interview preparation</strong>, live coding practice, and technical doubt resolution.</li>
         </ul>
       </article>
 
       <!-- Freelance -->
       <article class="entry">
         <div class="entry-top">
-          <span class="entry-title">Self-Employed</span> — <span class="entry-subtitle">Freelance Web &amp; Digital Marketing Consultant</span>
+          <span><span class="entry-title">Self-Employed</span> — <span class="entry-subtitle">Freelance Web &amp; Digital Marketing Consultant</span></span>
           <span class="entry-right">Aug 2019 – Dec 2022 | Kota, India (Remote)</span>
         </div>
         <ul class="bullets">
@@ -302,34 +305,17 @@
       <!-- Full stack AI Summarizer -->
       <article class="entry">
         <div class="entry-top">
-          <span class="entry-title">Full Stack AI Summarizer</span>
-          <span class="tech-stack-tag"> — React.js, Express.js, Node.js, LLM Integration</span>
+          <span><span class="entry-title">Full Stack AI Summarizer</span><span class="tech-stack-tag"> — React.js, Express.js, Node.js, LLM Integration</span></span>
         </div>
         <ul class="bullets">
           <li>Built a full-stack AI summarization tool that condenses lengthy text into concise, structured summaries while retaining key information and main points.</li>
         </ul>
       </article>
 
-      <!-- Chatbot Flow Builder -->
-      <article class="entry">
-        <div class="entry-top">
-          <span class="entry-title">Chatbot Flow Builder</span>
-          <span class="tech-stack-tag"> — React.js, React Flow, Vite, Tailwind CSS</span>
-          <span class="entry-right">
-            <a href="https://chatbot-flow-builder-seven-eta.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">[Live Demo]</a>
-            <a href="https://github.com/Mohammmedrafique/Chatbot-flow-builder" target="_blank" rel="noopener noreferrer" class="project-link">[GitHub]</a>
-          </span>
-        </div>
-        <ul class="bullets">
-          <li>Engineered a visual node-based conversational workflow editor with drag-and-drop message nodes, edge-validation rules, localStorage persistence, and PNG export.</li>
-        </ul>
-      </article>
-
       <!-- Full-Stack Blog Platform -->
       <article class="entry">
         <div class="entry-top">
-          <span class="entry-title">Full-Stack Blog Platform</span>
-          <span class="tech-stack-tag"> — MongoDB, Express.js, React.js, Node.js, JWT</span>
+          <span><span class="entry-title">Full-Stack Blog Platform</span><span class="tech-stack-tag"> — MongoDB, Express.js, React.js, Node.js, JWT</span></span>
           <span class="entry-right">
             <a href="https://blog-web-app-qbvk.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">[Live Demo]</a>
             <a href="https://github.com/Mohammmedrafique/Blog_web_app" target="_blank" rel="noopener noreferrer" class="project-link">[GitHub]</a>
@@ -346,13 +332,13 @@
       <h2 class="section-title">Education &amp; Certifications</h2>
       <div class="entry" style="margin-bottom: 2.5pt;">
         <div class="entry-top">
-          <span class="entry-title">Rajasthan Technical University, Kota</span> — <span class="entry-subtitle">Bachelor of Engineering (B.E.), Civil Engineering</span>
+          <span><span class="entry-title">Rajasthan Technical University, Kota</span> — <span class="entry-subtitle">Bachelor of Engineering (B.E.), Civil Engineering</span></span>
           <span class="entry-right">Graduated Jan 2021 | Kota, Rajasthan</span>
         </div>
       </div>
       <div class="entry" style="margin-bottom: 0;">
         <div class="entry-top">
-          <span class="entry-title">Masai</span> — <span class="entry-subtitle">Full Stack Web Development Program (Computer Programming)</span>
+          <span><span class="entry-title">Masai</span> — <span class="entry-subtitle">Full Stack Web Development Program (Computer Programming)</span></span>
           <span class="entry-right">Jan 2023 – Dec 2023 | 2,160 Hours</span>
         </div>
         <div style="font-size: 8pt; color: #475569;">
